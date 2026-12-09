@@ -1,0 +1,6 @@
+{
+  "name": "CronoSENA Gestión",
+  "description": "Cronograma móvil de entregas finales, recordatorios, notas clave y recursos multimedia para aprendices del TGO en Gestión Empresarial del SENA.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}

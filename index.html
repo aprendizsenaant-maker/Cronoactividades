@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>CronoSENA Gestión — Cronograma TGO en Gestión Empresarial</title>
+    <meta
+      name="description"
+      content="Cronograma interactivo para programar entregas finales de las competencias del programa Tecnólogo en Gestión Empresarial del SENA con recordatorios, notas clave y multimedia."
+    />
+    <meta property="og:title" content="CronoSENA Gestión — Cronograma TGO en Gestión Empresarial" />
+    <meta
+      property="og:description"
+      content="Organiza tus entregas finales, notas clave, recordatorios y recursos multimedia del TGO en Gestión Empresarial del SENA."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('cronosena_theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F6F7F6] dark:bg-[#0B0F0D] text-[#111814] dark:text-neutral-100 antialiased selection:bg-[#007A33]/15 dark:selection:bg-[#22C55E]/25 selection:text-[#005C26] dark:selection:text-[#86EFAC] transition-colors">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
